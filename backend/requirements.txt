@@ -1,0 +1,11 @@
+fastapi
+uvicorn 
+sqlalchemy 
+psycopg2-binary 
+alembic 
+pandas 
+scikit-learn 
+pydantic 
+pytest
+ruff
+httpx2
